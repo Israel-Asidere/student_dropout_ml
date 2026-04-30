@@ -15,6 +15,7 @@ This dissertation applies machine learning to predict student dropout and academ
 ### 1. Class Distribution Before & After SMOTE
 The raw dataset was imbalanced — more graduates than dropouts. SMOTE was applied to the training set to balance both classes to 1,767 samples each, giving the model equal exposure to both outcomes.
 
+<img width="744" height="530" alt="Image" src="https://github.com/user-attachments/assets/75815b1f-2e11-4772-813a-d70100e8b7fe" />
 > *Fig. 10 in the report shows a before/after bar chart of class distribution.*
 
 ### 2. Model Performance — Classification Report Summary
